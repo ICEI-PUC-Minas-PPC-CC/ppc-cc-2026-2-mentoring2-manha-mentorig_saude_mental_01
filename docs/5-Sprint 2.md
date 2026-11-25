@@ -97,3 +97,9 @@ O detalhamento do que deverá será entregue, será definido em sala junto com s
 #
 "Agradecer e se despedir dos convidados e se despedir para a câmera."
 
+
+
+=========================================================================================================
+
+DATA DO PODCAST MARCADA PARA O DIA 03 de Dezembro às 13 horas no labcom
+
