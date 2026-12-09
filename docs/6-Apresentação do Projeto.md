@@ -8,7 +8,7 @@ https://youtu.be/gzpSV9puRvU
 
 https://youtu.be/g5OBORloouk
 
-## Termos de uso de imagem e voz
+### Termos de uso de imagem e voz
 
 [André Neri](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem.jpg)
 
@@ -17,3 +17,7 @@ https://youtu.be/g5OBORloouk
 [Miguel Marques Ramos](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem2.jpg)
 
 [Patrícia Rocha - responsável por Marina Merli Rocha](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem2.jpg)
+
+### Registros de imagens
+[Foto 1] (https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/57eb928b-491c-41af-99b3-b81b09e3d167.jpg?raw=true) [Foto 2] [Foto 3]
+
