@@ -12,17 +12,19 @@ https://youtu.be/g5OBORloouk
 
 [André Neri](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/Autoriza%C3%A7%C3%A3o%20de%20diretrizes%20de%20imagem%20para%20grava%C3%A7%C3%A3o%20do%20podcast/AndreNeri.jpg?raw=true)
 
-[Douglas Salles](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem.jpg)
+[Douglas Salles](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/Autoriza%C3%A7%C3%A3o%20de%20diretrizes%20de%20imagem%20para%20grava%C3%A7%C3%A3o%20do%20podcast/DouglasSalles.jpg?raw=true)
 
-[João Pedro Velho Gil](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem4.jpg)
+[João Pedro Gil](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/Autoriza%C3%A7%C3%A3o%20de%20diretrizes%20de%20imagem%20para%20grava%C3%A7%C3%A3o%20do%20podcast/JoaoPedroGil.jpg?raw=true)
 
-[Luis Henrique Teodoro](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem.jpg)
+[Luis Henrique Teodoro](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/Autoriza%C3%A7%C3%A3o%20de%20diretrizes%20de%20imagem%20para%20grava%C3%A7%C3%A3o%20do%20podcast/LuisTeodoro.jpg?raw=true)
 
-[Miguel Marques Ramos](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem2.jpg)
+[Miguel Ramos](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/Autoriza%C3%A7%C3%A3o%20de%20diretrizes%20de%20imagem%20para%20grava%C3%A7%C3%A3o%20do%20podcast/MiguelRamos.jpg?raw=true)
 
-[Raphael Alkmin](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem.jpg)
+[Raphael Alkmin](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/Autoriza%C3%A7%C3%A3o%20de%20diretrizes%20de%20imagem%20para%20grava%C3%A7%C3%A3o%20do%20podcast/RaphaelAlkmin.jpg?raw=true)
 
-[Patrícia Rocha - responsável por Marina Merli Rocha](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem2.jpg)
+[Dayene Dias - responsável por Arthur Henrique Dias](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/Autoriza%C3%A7%C3%A3o%20de%20diretrizes%20de%20imagem%20para%20grava%C3%A7%C3%A3o%20do%20podcast/DayeneDias-Arthur.jpg?raw=true)
+
+[Patrícia Rocha - responsável por Marina Merli Rocha](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/Autoriza%C3%A7%C3%A3o%20de%20diretrizes%20de%20imagem%20para%20grava%C3%A7%C3%A3o%20do%20podcast/PatriciaRocha-Marina.jpg?raw=true)
 
 ### Registros de imagens
 [Foto 1](https://raw.githubusercontent.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/refs/heads/main/57eb928b-491c-41af-99b3-b81b09e3d167.jpg) 
