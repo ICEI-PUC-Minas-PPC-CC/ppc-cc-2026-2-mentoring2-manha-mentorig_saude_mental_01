@@ -12,7 +12,6 @@
 - Luis Henrique Acras Teodoro
 - Miguel Marques Ramos
 - Raphael Alkmin 
-- Vitor Kelvin Ribeiro
 
 ## Professor
 
