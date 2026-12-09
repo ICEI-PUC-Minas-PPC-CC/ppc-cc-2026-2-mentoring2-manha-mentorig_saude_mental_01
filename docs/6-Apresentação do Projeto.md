@@ -24,7 +24,7 @@ https://youtu.be/g5OBORloouk
 
 [Dayene Dias - responsável por Arthur Henrique Dias](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/Autoriza%C3%A7%C3%A3o%20de%20diretrizes%20de%20imagem%20para%20grava%C3%A7%C3%A3o%20do%20podcast/DayeneDias-Arthur.jpg?raw=true)
 
-[Patrícia Rocha - responsável por Marina Merli Rocha](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/Autoriza%C3%A7%C3%A3o%20de%20diretrizes%20de%20imagem%20para%20grava%C3%A7%C3%A3o%20do%20podcast/PatriciaRocha-Marina.jpg?raw=true)
+[Patrícia Rocha - responsável por Marina Merli Rocha](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/Autoriza%C3%A7%C3%A3o%20de%20diretrizes%20de%20imagem%20para%20grava%C3%A7%C3%A3o%20do%20podcast/PatriciaRocha-Mariana.jpg?raw=true)
 
 ### Registros de imagens
 [Foto 1](https://raw.githubusercontent.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/refs/heads/main/57eb928b-491c-41af-99b3-b81b09e3d167.jpg) 
