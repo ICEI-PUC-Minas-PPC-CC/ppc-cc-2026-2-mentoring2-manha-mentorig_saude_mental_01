@@ -19,5 +19,5 @@ https://youtu.be/g5OBORloouk
 [Patrícia Rocha - responsável por Marina Merli Rocha](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem2.jpg)
 
 ### Registros de imagens
-[Foto 1] (57eb928b-491c-41af-99b3-b81b09e3d167.jpg) [Foto 2] [Foto 3]
+([Foto 1](https://raw.githubusercontent.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/refs/heads/main/57eb928b-491c-41af-99b3-b81b09e3d167.jpg)) [Foto 2] [Foto 3]
 
