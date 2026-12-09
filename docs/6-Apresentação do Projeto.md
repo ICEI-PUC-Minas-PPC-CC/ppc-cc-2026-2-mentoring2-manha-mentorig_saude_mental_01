@@ -12,7 +12,7 @@ https://youtu.be/g5OBORloouk
 
 [André Neri](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem.jpg)
 
-[João Pedro Velho Gil](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem3.jpg)
+[João Pedro Velho Gil](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem4.jpg)
 
 [Miguel Marques Ramos](https://github.com/ICEI-PUC-Minas-PPC-CC/ppc-cc-2026-2-mentoring2-manha-mentorig_saude_mental_01/blob/main/docs/Termo%20de%20imagem2.jpg)
 
